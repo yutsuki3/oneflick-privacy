@@ -1,6 +1,6 @@
-# OneFlick プライバシーポリシー
+# One Flick プライバシーポリシー
 
-iOS の日本語キーボード「OneFlick」のプライバシーポリシーです。
+iOS の日本語キーボード「One Flick」のプライバシーポリシーです。
 
 https://yutsuki3.github.io/oneflick-privacy/
 
